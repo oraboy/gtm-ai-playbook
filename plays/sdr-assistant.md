@@ -31,7 +31,7 @@ Missing any of these? We help you put them in place.
 
 Quick start: Export your best 50 customers and build one target list from them.
 
-Good to know: Works best after ICP and Messaging, which defines your segments.
+Good to know: Works best after AI ICP Decoder, which defines your segments.
 
 ---
 

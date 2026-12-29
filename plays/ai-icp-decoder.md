@@ -1,4 +1,4 @@
-# ICP and Messaging
+# AI ICP Decoder
 
 Learn from your won and lost deals who buys and why, so every email, page and ad speaks to the right buyer.
 

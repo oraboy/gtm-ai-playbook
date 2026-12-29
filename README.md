@@ -31,7 +31,7 @@ Every play is written out in full further down this page. The links open the sam
 
 | Play | Stage | Primary users | Setup | Impact |
 |---|---|---|---|---|
-| [ICP and Messaging](plays/icp-and-messaging.md) | The market | Marketing and sales leaders | Quick win | 5 of 5 |
+| [AI ICP Decoder](plays/ai-icp-decoder.md) | The market | Marketing and sales leaders | Quick win | 5 of 5 |
 | [Competitors Watch](plays/competitors-watch.md) | The market | Sales team | Quick win | 5 of 5 |
 | [Influencers Watch](plays/influencers-watch.md) | The market | Marketing team | Quick win | 3 of 5 |
 | [Market Watch](plays/market-watch.md) | The market | Sales and customer success teams | Quick win | 4 of 5 |
@@ -59,7 +59,7 @@ Every play is written out in full further down this page. The links open the sam
 
 ## The market
 
-### ICP and Messaging
+### AI ICP Decoder
 
 Learn from your won and lost deals who buys and why, so every email, page and ad speaks to the right buyer.
 
@@ -494,7 +494,7 @@ Missing any of these? We help you put them in place.
 
 Quick start: Export your best 50 customers and build one target list from them.
 
-Good to know: Works best after ICP and Messaging, which defines your segments.
+Good to know: Works best after AI ICP Decoder, which defines your segments.
 
 ### AI SDR
 
