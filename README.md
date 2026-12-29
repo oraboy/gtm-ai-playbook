@@ -27,6 +27,8 @@ Select Public References: [Anthropic's skills for sales and marketing](https://g
 
 ## The 25 plays at a glance
 
+Every play is written out in full further down this page. The links open the same text on its own page.
+
 | Play | Stage | Primary users | Setup | Impact |
 |---|---|---|---|---|
 | [ICP and Messaging](plays/icp-and-messaging.md) | The market | Marketing and sales leaders | Quick win | 5 of 5 |
