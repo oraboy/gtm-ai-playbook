@@ -20,7 +20,7 @@ You don't need a GTM team to use this playbook. If you're a founder who still do
 
 It's also easier to do now. Your data is small, there's nobody to train and your first sales hire gets a working system from day one instead of whatever is in your head.
 
-1. **Prospecting Scout:** Still validating or looking for your first customers? Find the right people in your market, reach out in your own voice and learn from every conversation.
+1. **Prospecting Scout:** Still validating or looking for your first customers? Give it a few profiles of people you'd like to meet. It finds more like them and writes a custom message for each one. You decide what gets sent.
 2. **Deal Brief:** One page for every open deal or pilot: where it stands, who decides, what's at risk and what to aim for on the next call. Start with the 3 deals that matter most.
 3. **Call to CRM Follow-up:** After every call you get the follow-up email and the next steps, ready to send. A Google Sheet is a good enough CRM to start with.
 4. **Discovery Brief:** Walk into every first call knowing who they are, what they probably need and what to ask.
@@ -449,7 +449,7 @@ Quick start: Export last quarter's data for your top 2 channels and get the firs
 
 ### Prospecting Scout
 
-Find the right people in your market and start real conversations with them, so you get early product feedback and your first customers.
+Give it a few profiles of people you'd like to reach and get more like them with a custom message for each, so you save hours and start more conversations.
 
 - **Primary users:** Founders and first sales hires
 - **Setup:** Quick win
@@ -457,35 +457,35 @@ Find the right people in your market and start real conversations with them, so 
 
 **How it works**
 
-This play connects your AI with your LinkedIn network, public sources and a data provider to find the people whose feedback matters most to your product.
+This play connects your AI with LinkedIn, public sources and a data provider to find the people you want to reach and help you start a conversation with each one.
 
-It's made for the early days, when you're validating an idea and have no customers to learn from yet. You describe the problem you solve and who has it. The AI builds a short list of people who live with that problem, finds a real reason to talk to each one and drafts a personal message in your voice. You send it from your own account and ask for advice, not for a sale.
+You give the scout a few examples or profiles of people you'd like to meet and your proposition: what you're building and why they should care. It searches LinkedIn, podcasts, conferences and communities for more people like them and explains why each one is relevant. Then it writes a custom message for each person based on what they do and talk about, with ideas for how to engage before and after you write.
 
-After each meeting you add your notes. The AI keeps track of what people told you, sharpens the list and shows who wants to see more. Those people are your design partners and first customers.
+It saves founders countless hours of searching and writing, and everything stays under your control. You choose who to contact, edit the message and send it yourself. Nothing is sent automatically.
 
-I use this play for my own startup, Ember, to find therapists to partner with.
+It's a great fit for the early days, when you're looking for product feedback and first customers. Add what you heard after each conversation and the next list gets sharper. I use it for my own startup, Ember, to find therapists to partner with.
 
 **Deliverables**
 
-- A Claude skill that finds and ranks the right people from your network, conferences, podcasts, communities and a data provider such as Apollo or Clay
-- A shared page with 10 people to contact this week: why them, why now and who can introduce you
-- A personal first message and a follow-up for each one, in your voice and ready to send
-- A one-page brief before each meeting and a feedback log after it: pains, objections, their exact words and who wants to be a design partner
+- A Claude skill that takes your example profiles and proposition and finds more people like them
+- A shared page with your list: who they are, why they're relevant and who can introduce you
+- A custom message and a follow-up for each person, in your voice and ready for you to edit and send
+- Ways to engage with each one, such as a post to comment on or a talk to mention
+- A simple log of who replied and what you learned
 
 **Data & considerations**
 
 Requires:
 
-- A few lines on the problem you solve and who has it
-- 5 people you'd love to talk to
-- Your LinkedIn connections export
-- Notes from conversations you already had, if any
+- A few examples or profiles of people you'd like to reach
+- Your proposition: what you're building and why they should care
+- Your LinkedIn connections export, to find warm introductions
 
 Missing any of these? We help you put them in place.
 
-Quick start: Give it 5 people you'd love to meet, get 20 more like them and send the first 10 messages this week.
+Quick start: Give it 5 profiles and your proposition, get 20 more people like them and send your first 10 messages this week.
 
-Good to know: You send every message yourself. LinkedIn doesn't allow tools that send for you. Works well with LinkedIn Ghostwriter, so people who check your profile see that you know the problem.
+Good to know: Works well with LinkedIn Ghostwriter, so people who check your profile see that you know their world.
 
 ### Inbound Lead Agent
 
