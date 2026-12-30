@@ -463,7 +463,7 @@ You give the scout a few examples or profiles of people you'd like to meet and y
 
 It saves founders countless hours of searching and writing, and everything stays under your control. You choose who to contact, edit the message and send it yourself. Nothing is sent automatically.
 
-It's a great fit for the early days, when you're looking for product feedback and first customers. Add what you heard after each conversation and the next list gets sharper. I use it for my own startup, Ember, to find therapists to partner with.
+It's a great fit for the early days, when you're looking for product feedback and first customers. Add what you heard after each conversation and the next list gets sharper.
 
 **Deliverables**
 
