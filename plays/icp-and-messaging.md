@@ -5,7 +5,7 @@ This play has a new name and page: [AI ICP Decoder](ai-icp-decoder.md). The full
 Learn from your won and lost deals who buys and why, so every email, page and ad speaks to the right buyer.
 
 - **Stage:** The market
-- **Primary users:** Marketing and sales leaders
+- **Primary users:** Founders, marketing and sales leaders
 - **Setup:** Quick win
 - **Impact:** 5 of 5
 
@@ -25,7 +25,7 @@ It groups your best customers into 3 to 5 segments and writes the message for ea
 
 Requires:
 
-- CRM records for closed deals (wins and losses)
+- CRM records or a simple list of closed deals (wins and losses)
 - Call recordings or notes
 - Current messaging and ICP definition
 

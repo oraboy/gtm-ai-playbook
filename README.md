@@ -2,7 +2,7 @@
 
 By Oren Raboy, AI Builder & Architect for GTM teams
 
-25 ways to put AI to work in marketing, sales and customer success. Each play says how it works, what you get and what data it uses.
+25 ways to put AI to work in marketing, sales and customer success. Each play says how it works, what you get and what data it uses. It works for established GTM teams and for founders who still do the selling.
 
 ## Implementing AI across your GTM organization
 
@@ -13,6 +13,22 @@ It has to be connected to the right data in your company, with the right permiss
 And it has to fit your business and the way you work. Sometimes that's a skill, where we teach the AI how you run a discovery call. Sometimes it's an agent that takes care of the routine work. And sometimes the tool you already pay for has good AI in it and we get your team using it.
 
 It can get confusing and sometimes technical. You also need to really understand your GTM motion and how your people work. This playbook shows you what to build and I bring the experience to make it work for your team.
+
+## Founder-led or a small team? Start here
+
+You don't need a GTM team to use this playbook. If you're a founder who still does the selling, you're the SDR, the AE and the CSM. The plays do the prep and the follow-up around your calls, so you can run more deals without hiring first.
+
+It's also easier to do now. Your data is small, there's nobody to train and your first sales hire gets a working system from day one instead of whatever is in your head.
+
+1. **Deal Brief:** One page for every open deal or pilot: where it stands, who decides, what's at risk and what to aim for on the next call. Start with the 3 deals that matter most.
+2. **Call to CRM Follow-up:** After every call you get the follow-up email and the next steps, ready to send. A Google Sheet is a good enough CRM to start with.
+3. **Discovery Brief:** Walk into every first call knowing who they are, what they probably need and what to ask.
+4. **AI ICP Decoder:** With a handful of customers you go deep on each one: why they bought, why others didn't and what they said on calls. You get a sharp first ICP and check it against every new call.
+5. **LinkedIn Ghostwriter:** Early customers buy from the founder. Post in your own voice without losing half a day on it.
+
+All you need is an AI assistant like Claude or ChatGPT, recorded calls and a list of your deals. Notes in WhatsApp and Google Docs are fine to start with. Pick one play, run it on real deals for two weeks and then add the next. If buyers send you security questionnaires, add RFP Assistant. Already have a rep or two? The same plays teach them how you sell, so deals stop waiting for you.
+
+**How I work with founders:** A first brief is easy to try. What we do together is turn it into something that keeps running: your calls, email and deal list connected so you stop copying and pasting, the AI taught how you sell and a setup your first sales hire can take over. It's 1:1 and lighter than a full rollout. We meet every week, set up one play at a time on your real deals and in the tools you already have, and you can reach me on WhatsApp in between. You run it yourself from the start and the goal is that you won't need me. I've built startups as a founder and CEO, so we'll talk about your pipeline as much as about AI. The first conversation is free: bring one open deal and we'll pick your first play.
 
 ## What this playbook is based on
 
@@ -31,7 +47,7 @@ Every play is written out in full further down this page. The links open the sam
 
 | Play | Stage | Primary users | Setup | Impact |
 |---|---|---|---|---|
-| [AI ICP Decoder](plays/ai-icp-decoder.md) | The market | Marketing and sales leaders | Quick win | 5 of 5 |
+| [AI ICP Decoder](plays/ai-icp-decoder.md) | The market | Founders, marketing and sales leaders | Quick win | 5 of 5 |
 | [Competitors Watch](plays/competitors-watch.md) | The market | Sales team | Quick win | 5 of 5 |
 | [Influencers Watch](plays/influencers-watch.md) | The market | Marketing team | Quick win | 3 of 5 |
 | [Market Watch](plays/market-watch.md) | The market | Sales and customer success teams | Quick win | 4 of 5 |
@@ -45,10 +61,10 @@ Every play is written out in full further down this page. The links open the sam
 | [Inbound Lead Agent](plays/inbound-lead-agent.md) | Leads | Sales development team (SDRs) | Intermediate | 4 of 5 |
 | [SDR Assistant](plays/sdr-assistant.md) | Leads | Sales development team (SDRs) | Intermediate | 5 of 5 |
 | [AI SDR](plays/ai-sdr.md) | Leads | Sales leaders | Advanced | 4 of 5 |
-| [Discovery Brief](plays/discovery-brief.md) | Leads | Sales development team (SDRs) | Quick win | 5 of 5 |
+| [Discovery Brief](plays/discovery-brief.md) | Leads | SDRs and founders who sell | Quick win | 5 of 5 |
 | [Lead Hub](plays/lead-hub.md) | Leads | SDRs and account executives | Intermediate | 3 of 5 |
-| [Deal Brief](plays/deal-brief.md) | Opportunities | Account executives | Quick win | 5 of 5 |
-| [Call to CRM Follow-up](plays/call-to-crm-follow-up.md) | Opportunities | Account executives | Intermediate | 5 of 5 |
+| [Deal Brief](plays/deal-brief.md) | Opportunities | Account executives and founders who sell | Quick win | 5 of 5 |
+| [Call to CRM Follow-up](plays/call-to-crm-follow-up.md) | Opportunities | Account executives and founders who sell | Intermediate | 5 of 5 |
 | [AI Deal Room](plays/ai-deal-room.md) | Opportunities | Account executives | Advanced | 4 of 5 |
 | [AI Quote Builder](plays/ai-quote-builder.md) | Opportunities | Account executives | Intermediate | 4 of 5 |
 | [RFP Assistant](plays/rfp-assistant.md) | Opportunities | Sales engineers | Intermediate | 5 of 5 |
@@ -63,7 +79,7 @@ Every play is written out in full further down this page. The links open the sam
 
 Learn from your won and lost deals who buys and why, so every email, page and ad speaks to the right buyer.
 
-- **Primary users:** Marketing and sales leaders
+- **Primary users:** Founders, marketing and sales leaders
 - **Setup:** Quick win
 - **Impact:** 5 of 5
 
@@ -83,7 +99,7 @@ It groups your best customers into 3 to 5 segments and writes the message for ea
 
 Requires:
 
-- CRM records for closed deals (wins and losses)
+- CRM records or a simple list of closed deals (wins and losses)
 - Call recordings or notes
 - Current messaging and ICP definition
 
@@ -533,7 +549,7 @@ Quick start: Run a pilot on one segment with your team approving every message.
 
 A one-page plan before every first call, with research, hypotheses and questions, so SDRs qualify faster.
 
-- **Primary users:** Sales development team (SDRs)
+- **Primary users:** SDRs and founders who sell
 - **Setup:** Quick win
 - **Impact:** 5 of 5
 
@@ -554,7 +570,7 @@ Before the call a page is ready for you: who they are, what they probably need, 
 Requires:
 
 - Calendar
-- CRM
+- CRM or a deal list
 - Sales playbook or a set of qualification questions
 
 Missing any of these? We help you put them in place.
@@ -599,7 +615,7 @@ Quick start: Create one page for a lead you spoke with this week.
 
 A brief before every deal call on where the deal stands, what changed and who is attending, so AEs walk in ready.
 
-- **Primary users:** Account executives
+- **Primary users:** Account executives and founders who sell
 - **Setup:** Quick win
 - **Impact:** 5 of 5
 
@@ -619,7 +635,7 @@ Each deal has one page that stays current: where it stands, what changed since l
 
 Requires:
 
-- CRM
+- CRM or a deal list
 - Calendar
 - Call transcripts
 - Deal stage definitions
@@ -634,7 +650,7 @@ Good to know: Using Gong? It has a Claude connector.
 
 A follow-up email, action items and CRM update drafted after every call, so nothing slips and the CRM stays current.
 
-- **Primary users:** Account executives
+- **Primary users:** Account executives and founders who sell
 - **Setup:** Intermediate
 - **Impact:** 5 of 5
 
@@ -656,7 +672,7 @@ Requires:
 
 - Call recordings or transcripts
 - Email
-- CRM with field and stage definitions
+- CRM with field and stage definitions, or a deal sheet
 
 Missing any of these? We help you put them in place.
 
@@ -913,7 +929,7 @@ Good to know: Works best after Customer Health Review, which brings the data tog
 
 ## Contact Oren
 
-Questions? Want to consult? Write me.
+Questions? Want to consult? Write me. Founders too: tell me where your deals get stuck and we'll pick the first play together.
 
 - LinkedIn: https://www.linkedin.com/in/orenraboy
 - WhatsApp: 054-544-8423 (https://wa.me/972545448423)

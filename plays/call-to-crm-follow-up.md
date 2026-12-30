@@ -3,7 +3,7 @@
 A follow-up email, action items and CRM update drafted after every call, so nothing slips and the CRM stays current.
 
 - **Stage:** Opportunities
-- **Primary users:** Account executives
+- **Primary users:** Account executives and founders who sell
 - **Setup:** Intermediate
 - **Impact:** 5 of 5
 
@@ -25,7 +25,7 @@ Requires:
 
 - Call recordings or transcripts
 - Email
-- CRM with field and stage definitions
+- CRM with field and stage definitions, or a deal sheet
 
 Missing any of these? We help you put them in place.
 

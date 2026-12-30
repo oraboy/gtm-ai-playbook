@@ -3,7 +3,7 @@
 A one-page plan before every first call, with research, hypotheses and questions, so SDRs qualify faster.
 
 - **Stage:** Leads
-- **Primary users:** Sales development team (SDRs)
+- **Primary users:** SDRs and founders who sell
 - **Setup:** Quick win
 - **Impact:** 5 of 5
 
@@ -24,7 +24,7 @@ Before the call a page is ready for you: who they are, what they probably need, 
 Requires:
 
 - Calendar
-- CRM
+- CRM or a deal list
 - Sales playbook or a set of qualification questions
 
 Missing any of these? We help you put them in place.

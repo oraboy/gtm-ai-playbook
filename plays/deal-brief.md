@@ -3,7 +3,7 @@
 A brief before every deal call on where the deal stands, what changed and who is attending, so AEs walk in ready.
 
 - **Stage:** Opportunities
-- **Primary users:** Account executives
+- **Primary users:** Account executives and founders who sell
 - **Setup:** Quick win
 - **Impact:** 5 of 5
 
@@ -23,7 +23,7 @@ Each deal has one page that stays current: where it stands, what changed since l
 
 Requires:
 
-- CRM
+- CRM or a deal list
 - Calendar
 - Call transcripts
 - Deal stage definitions
